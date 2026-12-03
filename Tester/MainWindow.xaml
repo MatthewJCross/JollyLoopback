@@ -1,0 +1,53 @@
+<Window x:Class="Tester.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="JollyLoopback — UDP Tester" Width="1100" Height="740" MinWidth="850" MinHeight="500"
+        Background="#10151C" Foreground="#E5EDF5" FontFamily="Segoe UI">
+    <Window.Resources>
+        <Style TargetType="Button">
+            <Setter Property="Margin" Value="4"/>
+            <Setter Property="Padding" Value="12,7"/>
+            <Setter Property="Background" Value="#28394D"/>
+            <Setter Property="Foreground" Value="#E5EDF5"/>
+        </Style>
+    </Window.Resources>
+    <DockPanel Margin="16">
+        <StackPanel DockPanel.Dock="Top">
+            <TextBlock FontSize="28" FontWeight="Bold">
+                <Run Text="Jolly" Foreground="#60E6A0"/><Run Text="Loopback" Foreground="#73A7FF"/>
+            </TextBlock>
+            <TextBlock Text="User-mode UDP transport • No adapter configuration or elevation" Margin="0,5,0,12"/>
+            <WrapPanel VerticalAlignment="Center">
+                <CheckBox x:Name="VirtualMode" Content="Virtual mode" IsChecked="True" Foreground="#E5EDF5" VerticalAlignment="Center" Margin="4"/>
+                <TextBlock Text="Port" VerticalAlignment="Center" Margin="12,0,4,0"/>
+                <TextBox x:Name="PortBox" Text="55000" Width="75" VerticalContentAlignment="Center"/>
+                <ComboBox x:Name="Role" Width="180" Margin="8,0" SelectedIndex="0"/>
+                <Button x:Name="StartButton" Content="Start endpoints" Click="Start_Click"/>
+                <Button Content="Stop" Click="Stop_Click"/>
+
+            </WrapPanel>
+            <WrapPanel>
+                <Button Content="Host → all clients" Click="Host_Click"/>
+                <Button Content="All clients → host" Click="Clients_Click"/>
+                <Button Content="Clear log" Click="Clear_Click"/>
+                <TextBlock x:Name="Status" VerticalAlignment="Center" Margin="12,0"/>
+            </WrapPanel>
+            <WrapPanel Margin="0,4,0,8">
+                <Button Content="Show / arrange endpoint windows" Click="Arrange_Click"/>
+                <TextBlock Text="Close an endpoint window to hide it; Stop closes all sockets." VerticalAlignment="Center"/>
+            </WrapPanel>
+            <ListView x:Name="Endpoints" Height="210" Background="#18212C" Foreground="#E5EDF5">
+                <ListView.View>
+                    <GridView>
+                        <GridViewColumn Header="Endpoint" DisplayMemberBinding="{Binding Name}" Width="140"/>
+                        <GridViewColumn Header="Logical IP" DisplayMemberBinding="{Binding Address}" Width="160"/>
+                        <GridViewColumn Header="Sent" DisplayMemberBinding="{Binding Sent}" Width="100"/>
+                        <GridViewColumn Header="Received" DisplayMemberBinding="{Binding Received}" Width="100"/>
+                    </GridView>
+                </ListView.View>
+            </ListView>
+            <TextBlock Text="Packet log" Margin="0,12,0,5" FontWeight="Bold"/>
+        </StackPanel>
+        <TextBox x:Name="LogBox" IsReadOnly="True" Background="#080D13" Foreground="#C9E3F9" FontFamily="Consolas" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Auto" TextWrapping="NoWrap"/>
+    </DockPanel>
+</Window>

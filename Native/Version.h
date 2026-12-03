@@ -1,0 +1,7 @@
+#ifndef JOLLY_VERSION_H
+#define JOLLY_VERSION_H
+
+#define JOLLY_VERSION_NUMBER 1,0,0,1
+#define JOLLY_VERSION_STRING "1.0.0.1"
+
+#endif

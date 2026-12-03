@@ -1,0 +1,210 @@
+# ============================================================
+# Visual Studio
+# ============================================================
+
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.rsuser
+*.sln.ide
+*.VC.db
+*.VC.opendb
+*.VC.VC.opendb
+*.sdf
+*.opensdf
+*.ncb
+ipch/
+
+# ============================================================
+# Build output directories
+# ============================================================
+
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+ARM/
+ARM64/
+[Bb]uild/
+[Oo]ut/
+[Aa]rtifacts/
+[Pp]ublish/
+
+# ============================================================
+# Native C/C++ build files
+# ============================================================
+
+*.obj
+*.o
+*.pch
+*.pdb
+*.idb
+*.ipdb
+*.iobj
+*.ilk
+*.exp
+*.lib
+*.res
+*.aps
+*.tlog
+*.lastbuildstate
+*.unsuccessfulbuild
+*.recipe
+*.sbr
+*.bsc
+*.pgc
+*.pgd
+*.map
+*.tlb
+*.tli
+*.tlh
+
+# ============================================================
+# Compiled binaries
+# ============================================================
+
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.sys
+*.ocx
+*.msi
+*.msix
+*.appx
+
+# ============================================================
+# .NET / C# / WPF
+# ============================================================
+
+*.cache
+*.g.cs
+*.g.i.cs
+*.baml
+*.AssemblyInfo.cs
+*.AssemblyInfoInputs.cache
+*.GeneratedMSBuildEditorConfig.editorconfig
+*.deps.json
+*.runtimeconfig.json
+*.runtimeconfig.dev.json
+project.assets.json
+project.nuget.cache
+
+# ============================================================
+# NuGet
+# ============================================================
+
+[Pp]ackages/
+*.nupkg
+*.snupkg
+*.nuget.props
+*.nuget.targets
+*.nuget.dgspec.json
+
+# ============================================================
+# Test results and code coverage
+# ============================================================
+
+[Tt]est[Rr]esults/
+[Bb]uild[Ll]og.*
+coverage/
+coverage*.xml
+coverage*.json
+coverage*.info
+*.coverage
+*.coveragexml
+*.trx
+
+# ============================================================
+# Profiling and diagnostics
+# ============================================================
+
+*.psess
+*.vsp
+*.vspx
+*.sap
+*.etl
+*.dmp
+*.mdmp
+*.log
+
+# ============================================================
+# Temporary and backup files
+# ============================================================
+
+*.tmp
+*.temp
+*.bak
+*.old
+*.orig
+*.swp
+*~
+~$*
+
+# ============================================================
+# CMake
+# ============================================================
+
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+cmake-build-*/
+CTestTestfile.cmake
+CMakeUserPresets.json
+compile_commands.json
+
+# ============================================================
+# Visual Studio extensions and other IDEs
+# ============================================================
+
+_ReSharper*/
+*.DotSettings.user
+.idea/
+.vscode/
+*.sln.iml
+
+# ============================================================
+# Local configuration and secrets
+# ============================================================
+
+.env
+.env.local
+*.pfx
+*.publishsettings
+*.pubxml.user
+appsettings.Local.json
+secrets.json
+
+# ============================================================
+# Windows system files
+# ============================================================
+
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ============================================================
+# Distribution archives
+# ============================================================
+
+*.zip
+*.7z
+*.rar
+
+# ============================================================
+# Retain third-party libraries where required
+# ============================================================
+
+!Libraries/**/*.dll
+!Libraries/**/*.lib
+!ThirdParty/**/*.dll
+!ThirdParty/**/*.lib

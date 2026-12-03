@@ -1,0 +1,6 @@
+LIBRARY JollyLoopback
+EXPORTS
+    JollyOpen
+    JollySendTo
+    JollyRecvFrom
+    JollyClose
